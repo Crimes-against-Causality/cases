@@ -18,7 +18,7 @@ The city of Ravenport had grown tired of being called a dangerous place to cycle
 
 At the press conference, a line chart showed the city's injury rate falling from 20 to 14.6 per 10,000 journeys or approximately a 27% decline. The result was easy to understand and appeared to be based on routine police injury records rather than a voluntary online survey. A transport officer noted that the estimated number of journeys had been the same in both observation periods, helping to make the before-and-after comparison straightforward.
 
-The transport department claims that the initiative *made cycling safer for each cyclist*. However, Wilbert Wright takes a closer look at the evidence and is not convinced. Why?
+The transport department claims that the initiative *made cycling safer for each cyclist*. However, Wilbert Wright took a closer look at the evidence and is not convinced. Why?
 
 ## Exhibit 1: Route-level records
 *Police-recorded injuries, journeys and road categories for equally long monitoring periods.*
@@ -34,14 +34,14 @@ The transport department claims that the initiative *made cycling safer for each
 ## Exhibit 2: Other transport records
 *Hospital series: serious injuries and estimated reporting completeness.*
 
-| year | serious_injuries | share_complete_hospital_records |
+| Year | Serious injuries | Share of complete hospital records |
 | --- | --- | --- |
 | Before | 36 | 0.93 |
 | After | 31 | 0.98 |
 
 *Exposure measures from two separate monitoring systems.*
 
-| year | residents_who_cycle_weekly | automated_journey_estimate |
+| Period | Residents who cycle weekly | Automated journey estimate |
 | --- | --- | --- |
 | Before | 12400 | 100000 |
 | After | 15300 | 100000 |
