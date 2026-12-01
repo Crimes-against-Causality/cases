@@ -14,18 +14,18 @@ summary: "Does olive oil truly halve hypertension risk, or do the groups differ 
 
 ## The crime scene
 
-Ravenport has always been proud of its olive oil imports. For the local newspaper, however, it has suddenly become a medical breakthrough. A five-year study by the Harland Health Authority followed 1,200 adults and reported that those who used the most olive oil were less likely to develop high blood pressure than those who used very little. Within a week, supermarkets were placing bottles next to signs reading *A healthier heart starts here*.
+Ravenport has always been proud of its olive oil imports. For the Evening Clarion, however, it has suddenly become a medical breakthrough. A five-year study by the Harland Health Authority followed 1,200 adults and reported that those who used the most olive oil were less likely to develop high blood pressure than those who used very little. Within a week, supermarkets were placing bottles next to signs reading *A healthier heart starts here*.
 
 The study did not originate as a trial of a new diet. At enrollment, residents were asked to describe their usual eating habits in a questionnaire. The researchers used these initial answers to divide them into higher- and lower-consumption groups. Participants continued eating as they wished and completed further dietary questionnaires each year during the study. Nurses and clinicians followed their health over time and recorded who developed high blood pressure. By the end of the observation period, 60 of the 600 people in the higher-consumption group had received a hypertension diagnosis, compared with 120 of the 600 in the lower-consumption group.
 
-Ravenport's largest newspaper gave the results a prominent front-page headline. The incidence was calculated as 10% in one group and 20% in the other, and described this as a halving of risk. The paper went a step further: readers were encouraged to add two tablespoons of olive oil to their food every day. 
+The incidence was calculated as 10% in one group and 20% in the other, and described this as a halving of risk. The paper went a step further: readers were encouraged to add two tablespoons of olive oil to their food every day. 
 
 Wilbert Wright appreciates public health research, but not when it draws questionable conclusions.
 
 
 ## Exhibit 1: The cohort result
 
-The study followed 1,200 adults who did not have hypertension at the beginning. Participants were divided into two groups based on their reported olive-oil consumption at enrollment. The percentages below show recorded diagnoses relative to the number enrolled. Baseline risk is a pre-study clinical risk score, not incident hypertension.
+The study followed 1,200 adults who did not have hypertension at the beginning. Participants were divided into two groups based on their reported olive-oil consumption at enrollment. The percentages below show recorded diagnoses relative to the number enrolled. 
 
 | Olive-oil group | Enrolled | Diagnosed in follow-up | Recorded diagnoses / enrolled | 
 | --- | ---: | ---: | ---: | ---: |
