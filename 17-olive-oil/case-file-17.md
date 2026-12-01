@@ -1,7 +1,7 @@
 ---
 number: 17
 slug: olive-oil
-title: "The Olive Oil Solution"
+title: "The Olive Oil Fix"
 detective: "Wilbert Wright"
 author: "Dylan Thurgood"
 difficulty: 3
