@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "harland-places",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32630" } },
+"features": [
+{"type":"Feature","properties":{"name":"Tobias City","type":"capital","label_dx":0.0,"label_dy":25.0},"geometry":{"type":"Point","coordinates":[555000.0,5275000.0]}},
+{"type":"Feature","properties":{"name":"Ravenport","type":"city","label_dx":58.0,"label_dy":0.0},"geometry":{"type":"Point","coordinates":[620000.0,5148000.0]}},
+{"type":"Feature","properties":{"name":"Sallowfield","type":"city","label_dx":0.0,"label_dy":25.0},"geometry":{"type":"Point","coordinates":[455000.0,5035000.0]}},
+{"type":"Feature","properties":{"name":"Grenwick","type":"city","label_dx":0.0,"label_dy":25.0},"geometry":{"type":"Point","coordinates":[375000.0,5225000.0]}},
+{"type":"Feature","properties":{"name":"Northaven","type":"city","label_dx":0.0,"label_dy":25.0},"geometry":{"type":"Point","coordinates":[495000.0,5405000.0]}},
+{"type":"Feature","properties":{"name":"Marrow Head","type":"plant","label_dx":0.0,"label_dy":17.0},"geometry":{"type":"Point","coordinates":[595000.0,5050000.0]}},
+{"type":"Feature","properties":{"name":"Dunmere","type":"plant","label_dx":0.0,"label_dy":17.0},"geometry":{"type":"Point","coordinates":[460000.0,5110000.0]}},
+{"type":"Feature","properties":{"name":"Caldrey Fell","type":"plant","label_dx":0.0,"label_dy":17.0},"geometry":{"type":"Point","coordinates":[325000.0,5300000.0]}}
+]
+}

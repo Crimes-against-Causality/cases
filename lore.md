@@ -32,6 +32,12 @@ Harland is not an autocracy. Opposition parties exist and sometimes win. The pre
 - **The Office for Scientific Integrity (OSI)** — investigates research misconduct and replication failures. Small, independent, underpowered.
 - **The Directorate for Algorithmic Oversight (DAO)** — the body tasked with regulating AI in public services. Established with fanfare, currently staffed by eight people and a website that hasn't been updated in two years. Nora Nightingale has testified before them twice. Both times, she left the building feeling tired.
 
+**Geography:** Harland is a compact country, some 500 kilometres across, with a long coast and one deep estuary cutting into it from the south-east. Its 10.2 million people are spread over 115 districts, and spread very unevenly: half of them live on about an eighth of the land. The districts in and around the cities are small and crowded; those of the periphery are vast, quiet, and mostly known to the rest of the country from weather maps.
+
+The capital is **Tobias City**, an inland city of ministries, lobbyists, and committee rooms, and the largest in the Republic. Nobody outside an official letterhead uses the full name. To the rest of Harland it is simply *Bias City*, a nickname its residents have long stopped finding funny. **Ravenport**, on the estuary, is the second city. Three smaller ones complete the map: **Sallowfield**, the industrial centre of the south; **Grenwick**, a market town turned regional capital in the west; and **Northaven**, a fishing port on the north coast that the national press visits roughly once per election.
+
+**Currency:** Harlanders pay in **crowns**. A cup of filter coffee in the Strand costs about three of them; a month's rent in Ravenport, as a later case will show, costs a good deal more than it used to.
+
 ---
 
 ## The City: Ravenport
@@ -53,7 +59,7 @@ Ravenport is a port city, which means it has always been a city of arrivals and 
 
 **The Metropolitan Ledger** — Ravenport's oldest daily broadsheet, founded 1889. Respected, slightly fusty, with a science desk that is good on some days and catastrophically overconfident on others. The paper that published *"City's Worst Hospital Exposed."* It has a correction policy but buries the corrections. Ed Simpson works there.
 
-**The Harland Observer** — the national paper of record. Published from the capital, read in Ravenport by people who want to feel connected to national affairs. More careful than the Ledger, more boring. Occasionally scoops the Ledger on data stories by the simple expedient of reading the methodology section.
+**The Harland Observer** — the national paper of record. Published from Tobias City, read in Ravenport by people who want to feel connected to national affairs. More careful than the Ledger, more boring. Occasionally scoops the Ledger on data stories by the simple expedient of reading the methodology section.
 
 **The Evening Clarion** — a tabloid. Does not have a methodology section. Has a front page. Uses it.
 

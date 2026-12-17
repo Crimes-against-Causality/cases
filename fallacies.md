@@ -194,3 +194,27 @@ The smaller the sample, the more room chance has to fool you. With enough cases 
 When whoever measures, tends, or judges knows which subjects are "supposed" to respond, that knowledge leaks—not usually through fraud, but through a thousand small, unconscious nudges: the treated plant watered a little less, the promising patient examined more hopefully, the borderline case rounded the convenient way, the improvement noticed a beat sooner. Expectation is a real cause, and when it lines up with the treatment it becomes indistinguishable from it. This is why serious experiments are run *blind*: the people handling and assessing the subjects are kept from knowing who got what, so the outcome cannot be bent—however honestly—toward the answer everyone is hoping for.
 
 **How to catch it:** Ask who knew which subjects were being treated while the study ran, and whether that knowledge could have touched how the subjects were handled or how the results were recorded. If the hopeful experimenter also did the measuring, expect a thumb on the scale—even an innocent one.
+
+## Double axis
+
+**The con:** Drawing two series on two different vertical scales in one chart, so that where the lines sit, cross, or diverge is up to the designer.
+
+Two lines in one panel invite a comparison: which one is higher, which one is steeper, and when did they cross? But if each line answers to its own axis, all of this is decided by how the two scales are set against each other. Stretch one axis and its line flattens; shift it and the "crossover" moves to any year you like, or disappears. The data stay the same throughout. A double-axis chart puts quantities with different units, or of very different size, next to each other and asks the eye to treat them as comparable.
+
+**How to catch it:** Count the vertical axes. If there are two, ignore every crossing and every gap between the lines, and read each series on its own axis. Then work out the change in each series in percent and check whether the picture tells the same story.
+
+## Area bias
+
+**The con:** Colouring a map by region and letting the size of the regions, not the number of people in them, decide what the reader sees.
+
+On a map, a region gets as much colour as it has land. But most questions we ask of such maps are about people: how many voted this way, how many are vaccinated, how many are affected. People are not spread evenly, so a few large and nearly empty regions can paint most of the map in one colour while the majority lives in small regions that are barely visible. The map can be correct region by region and still leave the reader with the wrong impression of the whole.
+
+**How to catch it:** Ask whether the claim is about land or about people. If it is about people, ask where they live. A map on which large regions dominate tells you little until you know how many people each colour stands for. The same holds for anything else that is spread unevenly across the land, such as farms, cars, or hospital beds.
+
+## Modifiable areal unit problem
+
+**The con:** Presenting a result for regions as if it did not depend on how the regions were drawn.
+
+Statistics for areas are averages over everything inside them. Change the borders, or merge small areas into larger ones, and the averages change, sometimes enough to turn a pattern around. A map that gives each area a single colour hides this twice: it suggests that the area looks the same everywhere, and that its borders are a fact of nature. The larger and the more mixed the areas, the less a single value says about any place within them.
+
+**How to catch it:** Ask who drew the areas and for what purpose. Ask how different the places within one area are likely to be, especially in the largest ones. If possible, look at the same data for smaller or differently drawn units and see whether the pattern survives.
