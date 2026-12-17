@@ -194,3 +194,11 @@ The smaller the sample, the more room chance has to fool you. With enough cases 
 When whoever measures, tends, or judges knows which subjects are "supposed" to respond, that knowledge leaks—not usually through fraud, but through a thousand small, unconscious nudges: the treated plant watered a little less, the promising patient examined more hopefully, the borderline case rounded the convenient way, the improvement noticed a beat sooner. Expectation is a real cause, and when it lines up with the treatment it becomes indistinguishable from it. This is why serious experiments are run *blind*: the people handling and assessing the subjects are kept from knowing who got what, so the outcome cannot be bent—however honestly—toward the answer everyone is hoping for.
 
 **How to catch it:** Ask who knew which subjects were being treated while the study ran, and whether that knowledge could have touched how the subjects were handled or how the results were recorded. If the hopeful experimenter also did the measuring, expect a thumb on the scale—even an innocent one.
+
+## Double axis
+
+**The con:** Drawing two series on two different vertical scales in one chart, so that where the lines sit, cross, or diverge is up to the designer.
+
+Two lines in one panel invite a comparison: which one is higher, which one is steeper, and when did they cross? But if each line answers to its own axis, all of this is decided by how the two scales are set against each other. Stretch one axis and its line flattens; shift it and the "crossover" moves to any year you like, or disappears. The data stay the same throughout. A double-axis chart puts quantities with different units, or of very different size, next to each other and asks the eye to treat them as comparable.
+
+**How to catch it:** Count the vertical axes. If there are two, ignore every crossing and every gap between the lines, and read each series on its own axis. Then work out the change in each series in percent and check whether the picture tells the same story.
