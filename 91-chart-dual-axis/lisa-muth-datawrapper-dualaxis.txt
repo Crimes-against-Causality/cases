@@ -1,0 +1,477 @@
+Skip to main content <#main-content>
+Datawrapper logo
+<https://www.datawrapper.de/> Blog <https://www.datawrapper.de/blog>
+
+  *
+    Features <https://www.datawrapper.de/features>
+
+  *
+    Learn <https://www.datawrapper.de/learn>
+
+  *
+    Pricing <https://www.datawrapper.de/pricing>
+  *
+    Contact <https://www.datawrapper.de/contact>
+
+Sign in
+
+Sign in
+
+This article is brought to you by *Datawrapper*, a data visualization
+tool for creating *charts*, *maps*, and *tables*. *Learn more* <https://
+www.datawrapper.de/>.
+
+All Blog Categories
+
+<#all-categories>
+
+Opinions <https://www.datawrapper.de/blog/category/opinions>
+11 min
+May 8th, 2018
+
+
+  Why not to use two axes, and what to use instead
+
+The case against dual axis charts
+Portrait of Lisa Charlotte Muth
+Lisa Charlotte Muth
+
+*Edit, July 2026:* We originally published this article in May 2018 to
+explain why you couldn't create dual-axis charts in Datawrapper. Since
+then, we've changed our minds. We've learned that in some cases, dual-
+axis charts really are the best way to show the data — and that people
+who've learned to read them correctly (in financial services, for
+example) aren't misled by them. In fact, they find them incredibly
+useful. *As of July 2026, users on a **Business plan* <https://
+www.datawrapper.de/pricing>*can **build dual-axis charts in Datawrapper*
+<https://www.datawrapper.de/blog/dual-axis-charts>*.*
+
+But all the issues this original article pointed out are still valid. A
+general audience is indeed likely to misread dual-axis charts, for all
+the reasons explained here, so we'd still suggest considering the
+alternatives. That's why we keep the article around and only updated the
+intro.
+
+We've also published a new article on when to use dual-axis charts (and
+when not to), and, more importantly, how to make them less misleading if
+you do have to. *Read our new guide here.* <https://www.datawrapper.de/
+blog/dual-axis-charts-guide>
+
+We believe that charts with two different y-axes (also called double Y
+charts, dual-axis charts, dual-scale data charts, or superimposed
+charts) make it hard for most people to intuitively make right
+statements about two data series. This article explains why. We will
+first look at situations when people want to use dual axis charts, then
+we explain their problems, and afterward we’ll look at four alternatives:
+
+
+    Why people use dual axis charts
+
+Why do people use dual axis charts? We looked around and found that most
+people used them to show…
+
+*1 …two data series with the same measure, but different magnitudes*,
+e.g. the global GDP on one axis and the GDP of Germany on the other one:
+
+*2 …two data series that show the relative and the absolute values of
+something*, e.g. the GDP per capita on one axis and the absolute GDP on
+the other one:
+
+*3 …two data series for totally different values*, e.g. the GDP of a
+country on one axis and the life expectancy of that country on the other
+one:
+
+*4 …one data series, but the y-axis shows different scales*, e.g. the
+values in Fahrenheit on one axis and in Celsius on the other one:
+
+As you can see, dual axis charts are often used to show two different
+data series with a *different magnitude (=number range) and/or measure
+(GDP, life expectancy, etc)*. Often, their goal is to *compare two
+trends with each other*. Giving readers the possibility to do so makes a
+lot of sense – but there are some reasons why a dual axis chart is not
+the way to go. In fact, of these four use cases, we think that only the
+last dual axis chart can be used without being potentially misleading,
+since it only uses the second Y-axis to show an alternative scale and
+not a second data series.
+
+Let’s have a look at the problems with dual axis charts before thinking
+about alternatives:
+
+
+    The problems with dual axis charts
+
+Here’s the problem in a nutshell: *The scales of dual axis charts are
+arbitrary and can therefore (deliberately) mislead readers about the
+relationship between the two data series.*
+
+Let’s use some real Worldbank data <https://data.worldbank.org/
+indicator/NY.GDP.MKTP.CD?end=2016&start=1960&view=chart> for the German
+GDP and the global GDP between 2004 and 2016 to explain that:
+
+This chart has two different y-axes: The left axis shows the global GDP
+with a range from $40 to $80 trillion. The right axis shows the German
+GDP with a range between $2.5 and $4 trillion. The measure (US-Dollar)
+is the same, but we have a wildly different magnitude. A second axis
+sounds like a good solution – but there are three problems we have with
+them:
+
+
+      Zero baselines at different heights can mislead
+
+The proportions of the two scales are often different from each other in
+dual axis charts. If the left axis would go down to zero, the chart
+would be twice as long. If the right axis would go down to zero, the
+chart would be almost three times as long. This is how both axes look
+like when we extend them to zero:
+
+So while *the chart looks like* the German GDP and the global GDP go up
+at roughly the same rate (at least until 2014), they don’t. The global
+GDP increased by 80% until 2014; the GDP of Germany by 40%.
+
+Most readers are used to line charts with just one scale. So when they
+see a line chart with two scales, their intuition goes into the normal
+“that’s how I read a line chart”-mode: “Oh, two lines, cool, same rate,
+interesting”. Readers actively need to remind themselves that these two
+lines have less of a relationship than they’re used to seeing in a line
+chart.
+
+So how small is the relationship between these two lines? Let’s go
+crazy. Nothing really matters, right? *We can make all kinds of
+statements <http://www.tylervigen.com/spurious-correlations> with our
+two data sets if we just tweak the scales a little bit:*
+
+But that’s a problem we can solve, isn’t it? We can just set the zero
+baseline to the same height. Except:
+
+
+      Even zero baselines at the same height can mislead
+
+This is how the chart looks like with the same baseline. (Meaning, if we
+extended both y-axes to zero, they would have the same height.) In the
+best case, our readers will now think: “Seems like the global GDP
+increased more than the German GDP”. Yes! Success! Except, in the worst
+case, our readers will think: “In the first years, the German GDP was
+higher than the global GDP. And then in 2011, the two GDP’s were the same:”
+
+Why would anyone think that? Because humans have a tendency to set
+things in relation if they’re close-by <https://en.wikipedia.org/wiki/
+Principles_of_grouping#Proximity>, and this relationship becomes a huge
+part of the meaning they see in things. Data points and data series are
+not an exception to this rule. We automatically compare lines and points
+with each other; and it’s hard to remember that different scales are
+involved. *If things look close-by on a chart, it’s hard to constantly
+remember that actually, they are miles apart.*
+
+
+      They’re just hard to read
+
+“Ha,” you might say, “readers just need to look closer. I stared at this
+chart for a minute and I figured everything out.” Well, good for
+you. *But most of our readers don’t like to do math in their heads.
+(Which is ok: Our job is to do the math for them.)*
+
+A study from 2011 <https://www.lri.fr/~isenberg/publications/papers/
+Isenberg_2011_ASO.pdf> backs up that claim. Petra Isenberg, Anastasia
+Bezerianos, Pierre Dragicevic and Jean-Daniel Fekete showed 15 people
+four different charts that all showed values in different magnitudes,
+and observed how well these people could read the charts. One of them
+was a chart with a dual axis, which the researchers call “superimposed
+chart”. That’s what they found out:
+
+    We found across the board that the superimposed chart performed
+    poorly both in terms of accuracy and time. Participants’ feedback
+    from the questionnaire was also clearly against the superimposed
+    chart and it was ranked lowest by all but one participant.
+    Participants called it very confusing and demanding too much
+    concentration or reflection to decipher the non-monotonic and
+    discontinuous nature of the two scales. 
+    /– A Study on Dual-Scale Data Charts/ <https://www.lri.fr/~isenberg/
+    publications/papers/Isenberg_2011_ASO.pdf>
+
+The researchers go on and recommend to avoid dual axis charts
+altogether. We agree. We tried to show here that the danger of dual axis
+charts is that they’re not intuitive. Chart designers have the freedom
+to manipulate axes as they wish, which can lead to first visual
+impressions which are way off what the data actually says.
+
+
+    Alternatives
+
+However, there’s hope! There are alternatives. Here we will present four
+of them: Creating two charts, indexed charts, labeling and connected
+scatterplots.
+
+
+      Solution 1: Side-by-side charts
+
+If the problem is that the two lines create meaning because they’re so
+close together, let’s separate them! The first solution is to create two
+different charts with our two data series, also called side-by-side-
+charts. The advantage is that – like with a dual axis chart – side-by-
+side charts *don’t care how much the numbers differ*: We can create two
+different axes for two different charts. The disadvantage is that two
+charts might need more space than one chart.
+
+
+      Solution 2: Indexed charts
+
+If we want to keep both data series in one chart, we can create an
+indexed chart. That’s a chart that doesn’t tell us anything about
+absolute numbers, but *shows the relative change of our data series over
+time*: By what /percentage/ a variable increased or decreased over time.
+Labeling or tooltips can bring back information about the absolute
+numbers. And one can even show more than two data series in the same
+chart, as happened in this chart <https://river.datawrapper.de/_/
+OBiUu> by my co-worker Gregor, who compares the growth and decline of
+several cryptocurrencies with each other.
+This approach works only for data series with a similar rate of change,
+though. Cole Nussbaumer Knaflic makes that point really well in one of
+her articles <http://www.storytellingwithdata.com/blog/2016/2/1/be-gone-
+dual-y-axis>: If one of data series changes by +10000% and the other one
+by just +5%, the latter line will almost be invisible.
+
+
+      Solution 3: Prioritizing & labeling
+
+The third idea to prevent a dual axis is to just show one line: the more
+important data series of the two. We can then use chart annotations to
+add information about the data we leave out (the other data series).
+That’s also a recommendation by Cole Nussbaumer Knaflic <http://
+www.storytellingwithdata.com/blog/2016/2/1/be-gone-dual-y-axis>,
+although she called it “not exactly the eloquent solution I was
+imagining”. Indeed, this solution won’t work well for most data
+(including ours), but *can be a great alternative for dual axis charts
+that present absolute and relative numbers of the same measure*. For
+example, the following chart shows the unemployment /rate/ in the US,
+but gives information about the absolute numbers in form of annotations:
+
+
+      Solution 4: Connected Scatterplot
+
+Here it gets fancy: A connected scatterplot keeps one variable on the y-
+axis – but instead of time, it places the second variable on the x-axis.
+Suddenly, time doesn’t move from left to right, but wiggles through
+space. It’s really unintuitive^1 <#footnote-1>, but also lots of
+fun. Stephanie Evergreen recommends it as an alternative to a dual axis
+chart <http://stephanieevergreen.com/two-alternatives-to-using-a-second-
+y-axis/> in one of her articles. In our case, a connected scatterplot
+might be overkill; but we’ve seen cases <https://archive.nytimes.com/
+www.nytimes.com/imagepages/2010/05/02/business/02metrics.html> in which
+they are the best chart type for showing an insight.
+
+Of the four alternatives we show here, the first two will be useful in
+most cases. Let us know if we missed anything! We hope we could make our
+concerns understandable and show some ways how you can visualise your
+data even without a dual axis chart.
+
+------------------------------------------------------------------------
+
+
+      Further reading
+
+Here are articles by smart people who have opinions about using dual
+axis charts:
+
+  * *Dual-Scaled Axes in Graphs Are They Ever the Best Solution?
+    <https://www.perceptualedge.com/articles/
+    visual_business_intelligence/dual-scaled_axes.pdf>* by Stephen Few.
+    Looks first at column charts, then at line charts with dual axes and
+    concludes that he “cannot think of a situation that warrants them in
+    light of other, better solutions.”
+  * *Two Alternatives to Using a Second Y-Axis <http://
+    stephanieevergreen.com/two-alternatives-to-using-a-second-y-
+    axis>* by Stephanie Evergreen. Explains two alternatives to a second
+    Y-axis, two side-by-side graphs and a connected scatterplot.
+  * *Be gone, dual y-axis! <http://www.storytellingwithdata.com/
+    blog/2016/2/1/be-gone-dual-y-axis>* by Cole Nussbaumer Knaflic.
+    Shows a case when indexed charts as an alternative for dual axis
+    charts fail, and suggests a labeled chart instead.
+  * *Hadley Wickham’s arguments against dual axis charts <https://
+    stackoverflow.com/a/3101876>* on StackOverflow. Gives four arguments
+    why it’s not possible to create dual axis charts with his charting
+    library ggplot2.
+  * *Dual axes time series plots may be ok sometimes after all <http://
+    freerangestats.info/blog/2016/08/18/dualaxes>* by Peter Ellis. Makes
+    arguments against side-by-side charts, indexed charts, and connected
+    scatterplots, and explains Do’s and Don’ts of creating dual axis charts.
+
+1.
+Note that both the dual axis chart and the connected scatterplots are
+not intuitive, but differently so: The dual axis chart *promises the
+reader to be easily decipherable*, since it looks like the common line-
+chart that readers have seen so often and learned how to read. Quickly
+glancing at a dual axis chart for a second can plant misleading
+statements in a reader’s mind. Glancing at a connected scatterplot, on
+the other side, just ends in a confused face and the realisation “I need
+to take my time to understand this chart”. It’s not intuitive, but it
+also doesn’t lead to intuitive (and wrong) insights. ↩ <#ref-1>
+
+Portrait of Lisa Charlotte Muth
+
+*Lisa Charlotte Muth* (she/her, @lisacmuth, @lisacmuth@vis.social) is
+Datawrapper’s head of communications. She writes about best practices in
+data visualization and thinks of new ways to excite you about charts and
+maps. Lisa lives in Berlin.
+
+*Liked this article?* Maybe your friends will too:
+
+LinkedIn <https://www.linkedin.com/sharing/share-offsite/?url=https://
+www.datawrapper.de/blog/dualaxis>
+
+Bluesky <https://bsky.app/intent/compose?text=https://
+www.datawrapper.de/blog/dualaxis>
+
+
+    Newsletter
+
+Sign up to our newsletters <https://www.datawrapper.de/blog/newsletter>
+to get notified about everything new on our blog.
+
+
+    Related Posts
+
+Are connected scatterplots so bad? <https://www.datawrapper.de/blog/
+connected-scatterplots>
+
+
+      Are connected scatterplots so bad?
+
+<https://www.datawrapper.de/blog/connected-scatterplots>
+January 31st, 2024 by Luc Guillemot
+How to get started with data visualization <https://www.datawrapper.de/
+blog/how-to-get-started-with-data-visualization>
+
+
+      How to get started with data visualization
+
+<https://www.datawrapper.de/blog/how-to-get-started-with-data-
+visualization>
+November 15th, 2023 by Lisa Charlotte Muth
+It’s time for a more sophisticated color contrast check for data
+visualizations <https://www.datawrapper.de/blog/color-contrast-check-
+data-vis-wcag-apca>
+
+
+      It’s time for a more sophisticated color contrast check for data
+      visualizations
+
+<https://www.datawrapper.de/blog/color-contrast-check-data-vis-wcag-apca>
+January 12th, 2022 by Lisa Charlotte Muth
+
+
+    All Blog Categories
+
+Climate vis <https://www.datawrapper.de/blog/category/climate-data-
+vis>Color in data vis <https://www.datawrapper.de/blog/category/color-
+in-data-vis>Covid vis <https://www.datawrapper.de/blog/category/covid-
+data-vis>Data Vis Book Club <https://www.datawrapper.de/blog/category/
+book-club>Data Vis Dispatch <https://www.datawrapper.de/blog/category/
+data-vis-dispatch>Data vis do’s & don’ts <https://www.datawrapper.de/
+blog/category/datavis-dos-and-donts>Datawrapper News <https://
+www.datawrapper.de/blog/category/datawrapper-news>Fix my chart <https://
+www.datawrapper.de/blog/category/fix-my-chart>How to deal with data
+<https://www.datawrapper.de/blog/category/how-to-deal-with-data>Map
+Stories <https://www.datawrapper.de/blog/category/map-stories>Maps
+<https://www.datawrapper.de/blog/category/maps>Opinions <https://
+www.datawrapper.de/blog/category/opinions>Team news and hiring <https://
+www.datawrapper.de/blog/category/team-news>Uncategorized <https://
+www.datawrapper.de/blog/category/uncategorized>Under the hood <https://
+www.datawrapper.de/blog/category/under-the-hood>Unwrapped <https://
+www.datawrapper.de/blog/category/unwrapped>User stories <https://
+www.datawrapper.de/blog/category/how-others-use-us>Weekly Charts
+<https://www.datawrapper.de/blog/category/weekly-charts>
+View a chronological list of our articles <https://www.datawrapper.de/
+blog/posts/> Learn more about our newsletters <https://
+www.datawrapper.de/blog/newsletter/>
+
+  *
+    Datawrapper logo
+      o
+
+        Get Support <https://www.datawrapper.de/contact/support>
+      o
+
+        Contact Us <https://www.datawrapper.de/contact>
+  *
+    Product
+      o Charts <https://www.datawrapper.de/charts>
+      o Maps <https://www.datawrapper.de/maps>
+      o Tables <https://www.datawrapper.de/tables>
+      o Pricing <https://www.datawrapper.de/pricing>
+      o Case Studies <https://www.datawrapper.de/case-studies>
+  *
+    Features
+      o All Features <https://www.datawrapper.de/features>
+      o Custom Themes <https://www.datawrapper.de/custom-themes>
+      o Dark Mode <https://www.datawrapper.de/dark-mode>
+      o Print Export <https://www.datawrapper.de/print-export>
+      o Localization <https://www.datawrapper.de/localization>
+      o Teams <https://www.datawrapper.de/teams>
+      o Accessibility <https://www.datawrapper.de/accessibility>
+      o Privacy <https://www.datawrapper.de/embed-privacy>
+      o Security <https://www.datawrapper.de/security>
+      o PowerPoint Integration <https://www.datawrapper.de/powerpoint-
+        integration>
+  *
+    Resources
+      o Blog <https://www.datawrapper.de/blog>
+      o Docs <https://www.datawrapper.de/docs>
+      o River <https://river.datawrapper.de/>
+      o Webinars <https://www.datawrapper.de/webinars>
+      o Training Materials <https://www.datawrapper.de/training-materials>
+      o Developer Docs <https://www.datawrapper.de/developer/getting-
+        started>
+  *
+    Company
+      o About Us <https://www.datawrapper.de/about-us>
+      o Latest Improvements <https://www.datawrapper.de/changelog>
+      o Careers <https://www.datawrapper.de/careers>
+      o Privacy Policy <https://www.datawrapper.de/privacy>
+      o
+        Cookie Preferences
+
+      o Terms of Service <https://www.datawrapper.de/terms>
+      o Imprint <https://www.datawrapper.de/imprint>
+
+  *
+
+    <https://www.linkedin.com/company/datawrapper>
+  *
+
+    <https://bsky.app/profile/datawrapper.de>
+  *
+
+    <https://mastodon.social/@datawrapper>
+  *
+
+    <https://www.youtube.com/@datawrapper_de>
+  *
+
+    <https://github.com/datawrapper>
+  *
+
+    <https://www.facebook.com/Datawrapper-1974708932618275>
+  *
+
+    <https://www.instagram.com/datawrapper/>
+  *
+
+    <https://www.threads.com/@datawrapper>
+
+© 2026 Datawrapper is developed by Datawrapper GmbH <https://
+datawrapper.de/imprint>
+
+
+    We use cookies
+
+We are using cookies to ensure the best experience on our website. To
+learn more about us and how we use cookies read our Imprint <https://
+www.datawrapper.de/imprint> or Privacy Policy <https://
+www.datawrapper.de/privacy>.
+
+Accept all
+
+Reject non-essential
+
+Manage cookie preferences
+
